@@ -1,0 +1,10 @@
+{
+  "version": "0.4.0",
+  "cambios": [
+    "Quita los silencios de un video hablado",
+    "Volumen parejo para redes al exportar",
+    "Los videos HDR salen con color normal",
+    "Avisa si falta espacio en el disco"
+  ],
+  "enlace": "https://payano2003.github.io/ejpayano/"
+}
