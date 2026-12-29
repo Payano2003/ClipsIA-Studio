@@ -8,7 +8,7 @@ ClipsIA Studio trabaja en tu computadora. Tus videos, tu música, la transcripci
 
 ## 1. Qué guarda en tu computadora
 
-- **Proyectos, miniaturas, ajustes y papelera**, en la carpeta de datos del programa.
+- **Proyectos, plantillas, miniaturas, ajustes y papelera**, en la carpeta de datos del programa.
 - **Videos exportados**, en tu carpeta Videos o junto a tus clips de ClipsIA. Llevan en sus detalles el texto «Hecho con ClipsIA Studio».
 - **Tu licencia**: la clave y la fecha en que se revisó.
 - **Un registro de errores** (errores.log). No se envía a nadie; tú decides si lo mandas a soporte.
@@ -17,6 +17,7 @@ ClipsIA Studio trabaja en tu computadora. Tus videos, tu música, la transcripci
 
 - **Transcripción:** se hace en tu computadora. La primera vez baja el modelo de voz de Hugging Face. Tu video y tu audio no se envían.
 - **Aceleración NVIDIA (opcional):** si la instalas, se baja de PyPI.
+- **Plantillas nuevas:** solo cuando pulsas «Buscar nuevas en internet» se baja nuestra lista desde GitHub. No se envía nada tuyo. Las plantillas creadas desde una referencia se hacen en tu computadora y no guardan ese video ni esa imagen.
 - **Escribirnos:** los botones de correo y WhatsApp abren esos programas con un mensaje que tú revisas antes de enviar.
 
 Esos servicios ven tu dirección de internet al descargar, como cualquier página web, y tienen sus propias políticas.

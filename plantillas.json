@@ -1,0 +1,58 @@
+{
+ "plantillas": [
+  {
+   "id": "cocina",
+   "nombre": "Cocina",
+   "para": "Recetas y comida: tonos cálidos y texto amable.",
+   "estilo": {
+    "id": "viral",
+    "nombre": "Viral",
+    "fuente": "Trebuchet MS",
+    "tamano": 82,
+    "color_texto": "#FFFFFF",
+    "color_resaltado": "#FFD15C",
+    "color_borde": "#6B1F0F",
+    "grosor_borde": 7.0,
+    "sombra": 0.0,
+    "caja": false,
+    "negrita": true,
+    "mayusculas": false,
+    "karaoke": true,
+    "animacion": true,
+    "palabras_por_grupo": 4,
+    "posicion_y": 0.74,
+    "filtro": "calido"
+   },
+   "transicion": "barrido",
+   "duracion_transicion": 0.5,
+   "volumen_musica": 0.3
+  },
+  {
+   "id": "noticia",
+   "nombre": "Noticia",
+   "para": "Últimas noticias y datos: texto blanco sobre rojo.",
+   "estilo": {
+    "id": "viral",
+    "nombre": "Viral",
+    "fuente": "Arial",
+    "tamano": 74,
+    "color_texto": "#FFFFFF",
+    "color_resaltado": "#FFE98A",
+    "color_borde": "#B3121D",
+    "grosor_borde": 14.0,
+    "sombra": 0.0,
+    "caja": true,
+    "negrita": true,
+    "mayusculas": true,
+    "karaoke": true,
+    "animacion": false,
+    "palabras_por_grupo": 4,
+    "posicion_y": 0.78,
+    "filtro": "ninguno"
+   },
+   "transicion": "deslizar",
+   "duracion_transicion": 0.3,
+   "volumen_musica": 0.12
+  }
+ ]
+}

@@ -6,7 +6,7 @@ ClipsIA Studio es un programa para Windows desarrollado por E&J PAYANO (Repúbli
 
 ## 1. Qué es
 
-Un editor de video para tu computadora: recorta, une, pone subtítulos, estilos, transiciones y música, y exporta el video terminado. Funciona por sí solo; no necesita ClipsIA Pro.
+Un editor de video para tu computadora: recorta, une, pone subtítulos, plantillas, estilos, transiciones y música, y exporta el video terminado. Funciona por sí solo; no necesita ClipsIA Pro.
 
 ## 2. Licencia
 
@@ -24,7 +24,7 @@ Antes de pagar recibes por escrito el precio, lo que incluye, la duración y las
 
 ## 4. Tu contenido
 
-Los videos que creas son tuyos. Eres responsable de tener los derechos o permisos de los videos, la música y las letras que uses, y de cumplir las reglas de las plataformas donde publiques. E&J PAYANO no revisa tu contenido.
+Los videos que creas son tuyos. Eres responsable de tener los derechos o permisos de los videos, la música y las letras que uses, también los que elijas como referencia para crear una plantilla, y de cumplir las reglas de las plataformas donde publiques. E&J PAYANO no revisa tu contenido.
 
 ## 5. Transcripción automática
 

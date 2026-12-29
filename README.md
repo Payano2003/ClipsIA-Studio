@@ -1,6 +1,6 @@
 # ClipsIA Studio
 
-Editor de video para Windows, de **E&J PAYANO**: recorta, une, pone subtítulos automáticos, estilos, transiciones y música.
+Editor de video para Windows, de **E&J PAYANO**: recorta, une, pone subtítulos automáticos, plantillas, estilos, transiciones y música.
 
 **[Descargar ClipsIA Studio para Windows](https://github.com/Payano2003/ClipsIA-Studio/releases/latest/download/ClipsIA-Studio-Instalador.exe)** (137 MB, Windows 10 u 11 de 64 bits)
 
