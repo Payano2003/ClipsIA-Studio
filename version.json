@@ -1,11 +1,10 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "cambios": [
-    "Títulos, textos y tu usuario de TikTok en el video",
-    "Crea la portada con tu título",
-    "Mueve y agranda el video con el ratón",
-    "El sonido cambia solo entre bocina y audífonos",
-    "Sigue editando donde te quedaste"
+    "Títulos y textos con animación",
+    "Te sugiere títulos con frases de tu video",
+    "Coloca el texto solo, sin tapar los subtítulos",
+    "Portada, usuario de TikTok y sonido que cambia solo (desde la 0.4.3)"
   ],
   "enlace": "https://payano2003.github.io/ejpayano/"
 }
