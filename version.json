@@ -1,10 +1,11 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.3",
   "cambios": [
-    "Quita los silencios de un video hablado",
-    "Volumen parejo para redes al exportar",
-    "Los videos HDR salen con color normal",
-    "Avisa si falta espacio en el disco"
+    "Títulos, textos y tu usuario de TikTok en el video",
+    "Crea la portada con tu título",
+    "Mueve y agranda el video con el ratón",
+    "El sonido cambia solo entre bocina y audífonos",
+    "Sigue editando donde te quedaste"
   ],
   "enlace": "https://payano2003.github.io/ejpayano/"
 }
