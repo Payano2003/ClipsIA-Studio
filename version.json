@@ -1,9 +1,10 @@
 {
-  "version": "0.4.5",
+  "version": "0.4.6",
   "cambios": [
-    "Unir videos: junta pedazos de varios videos en uno solo",
-    "Mezcla videos verticales, horizontales o sin sonido",
-    "Transición en la unión, como en cualquier corte"
+    "Ordena con el mouse los videos que vas a unir",
+    "Dos videos a la vez: uno arriba y otro abajo, o al lado",
+    "Corregido: al unir un clip de un video largo entraba el video completo",
+    "Corregido: un falso «Error al exportar»"
   ],
   "enlace": "https://payano2003.github.io/ejpayano/"
 }
