@@ -1,10 +1,9 @@
 {
-  "version": "0.4.4",
+  "version": "0.4.5",
   "cambios": [
-    "Títulos y textos con animación",
-    "Te sugiere títulos con frases de tu video",
-    "Coloca el texto solo, sin tapar los subtítulos",
-    "Portada, usuario de TikTok y sonido que cambia solo (desde la 0.4.3)"
+    "Unir videos: junta pedazos de varios videos en uno solo",
+    "Mezcla videos verticales, horizontales o sin sonido",
+    "Transición en la unión, como en cualquier corte"
   ],
   "enlace": "https://payano2003.github.io/ejpayano/"
 }
